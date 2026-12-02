@@ -1,0 +1,4 @@
+MES TEMPS DE PRIÈRE – V2
+Décompresser l'archive. Pour GitHub Pages, déposer les fichiers contenus dans le dossier à la racine d'un dépôt, puis Settings > Pages > Deploy from a branch > main / (root). Ouvrir le lien publié sur Safari iPhone, Partager > Sur l'écran d'accueil. Après une première ouverture en ligne, le service worker met en cache les fichiers. Le mode hors connexion dépend du navigateur et peut être vidé par iOS.
+Données : calendrier CML 2026. Au 31 décembre, les limites nécessitant le Fajr du lendemain restent indisponibles jusqu'à l'import du calendrier 2027. Les dates suivantes ne sont pas extrapolées.
+Les limites Sobh (aube civile −6°, estimation non validée en fiqh), Asr (milieu de l'intervalle, approximation), Maghrib (15–20 min) doivent être vérifiées. Les corrections sont enregistrées localement. Pas de notifications, pas de géolocalisation, pas de synchronisation.
